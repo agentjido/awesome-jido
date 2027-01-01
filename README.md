@@ -471,7 +471,6 @@ GitHub marks these repositories as archived. Use them for reference.
 
 - [Awesome Elixir AI](https://github.com/agentjido/awesome-elixir-ai) - Explore the wider Elixir AI ecosystem.
 - [Awesome Self-Hosted Elixir](https://github.com/agentjido/awesome-selfhosted-elixir) - Find Elixir applications you can host yourself.
-- [Awesome Buildkite](https://github.com/mikehostetler/awesome-buildkite) - Find pipeline examples, plugins, and scripts for Buildkite.
 
 ## Contribute
 
