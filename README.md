@@ -2,11 +2,12 @@
 
 A curated guide to **Jido V3** and **ReqLLM** for Elixir developers.
 
-Start with [Jido](https://github.com/agentjido/jido) to build agents. In V3, the core package includes actions, signals, and AI reasoning.
+Use [Jidoka](#jidoka) to integrate agents into your Elixir application. [Jido V3](#official-jido-v3-sdk) provides the core framework for agents, actions, signals, and AI reasoning.
 Use [ReqLLM](https://github.com/agentjido/req_llm) with Jido or on its own to call language models, stream responses, and use tools.
 
 ## Contents
 
+- [Jidoka](#jidoka) - Agent runtime and integration
 - [Official Jido V3 SDK](#official-jido-v3-sdk)
 - [Community projects](#community-projects)
   - [Built with Jido and ReqLLM](#built-with-jido-and-reqllm)
@@ -15,9 +16,13 @@ Use [ReqLLM](https://github.com/agentjido/req_llm) with Jido or on its own to ca
 - [Related Awesome lists](#related-awesome-lists)
 - [Contribute](#contribute)
 
+## Jidoka
+
+[Jidoka](https://github.com/agentjido/jidoka) is the main agent runtime and integration library for Jido. Use it to define agents and connect them to your application’s tools. Jidoka runs model and tool calls, checks tool arguments, and can pause for approval before a tool runs.
+
 ## Official Jido V3 SDK
 
-These ten repositories form the scope of the coordinated Jido 3.0 release. Each project has its own version number. Check its dependencies before you select a release.
+These libraries support Jido V3 development. Each project has its own version number. Check its dependencies before you select a release.
 
 | Project | Use it to |
 | --- | --- |
@@ -29,8 +34,6 @@ These ten repositories form the scope of the coordinated Jido 3.0 release. Each 
 | [Jido Realm](https://github.com/agentjido/jido_realm) | Give agents access to working files, execution environments, and previews. |
 | [Jido Chat](https://github.com/agentjido/jido_chat) | Share message formats and content across chat platforms. |
 | [Jido Studio](https://github.com/agentjido/jido_studio) | Inspect and debug agents in a Phoenix LiveView dashboard. |
-| [Jidoka](https://github.com/agentjido/jidoka) | Define agents, manage tool approvals, and inspect model and tool calls. |
-| [Jidoka UI](https://github.com/agentjido/jidoka_ui) | Build interfaces with reusable Phoenix components. |
 
 ## Community projects
 

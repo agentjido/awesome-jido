@@ -1,7 +1,7 @@
 # Contribute to Awesome Jido
 
-We welcome public projects that use Jido packages, ReqLLM, or both.
-You can suggest your own project. The official SDK section follows the coordinated Jido 3.0 release. Add other projects to the community sections.
+We welcome public projects that use Jido, Jidoka, or ReqLLM.
+You can suggest your own project. Add projects that use Jidoka to **Built with Jido**. If they also use ReqLLM directly, choose **Built with Jido and ReqLLM**.
 
 ## Suggest a project
 
