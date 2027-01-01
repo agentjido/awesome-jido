@@ -1,44 +1,54 @@
 # Awesome Jido [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of Elixir libraries, tools, and applications that use **Jido**, **ReqLLM**, or both.
+A curated guide to **Jido V3** and **ReqLLM** for Elixir developers.
 
-Use [Jido](https://github.com/agentjido/jido) to build agents that respond to events and run actions.
-Use [ReqLLM](https://github.com/agentjido/req_llm) to call language models across providers.
-You can use either library on its own or combine them with [Jido AI](https://github.com/agentjido/jido_ai).
+Start with [Jido](https://github.com/agentjido/jido) to build agents. In V3, the core package includes actions, signals, and AI reasoning.
+Use [ReqLLM](https://github.com/agentjido/req_llm) with Jido or on its own to call language models, stream responses, and use tools.
 
 ## Contents
 
-- [Official libraries and tools](#official-libraries-and-tools)
-- [Built with Jido and ReqLLM](#built-with-jido-and-reqllm)
-- [Built with Jido](#built-with-jido)
-- [Built with ReqLLM](#built-with-reqllm)
+- [Official Jido V3 SDK](#official-jido-v3-sdk)
+- [Community projects](#community-projects)
+  - [Built with Jido and ReqLLM](#built-with-jido-and-reqllm)
+  - [Built with Jido](#built-with-jido)
+  - [Built with ReqLLM](#built-with-reqllm)
 - [Related Awesome lists](#related-awesome-lists)
 - [Contribute](#contribute)
 
-## Official libraries and tools
+## Official Jido V3 SDK
 
-- [Jido](https://github.com/agentjido/jido) - Build agents and manage their state and behavior on the BEAM.
-- [ReqLLM](https://github.com/agentjido/req_llm) - Generate text, stream responses, and call tools through one Elixir API.
-- [Jido AI](https://github.com/agentjido/jido_ai) - Give Jido agents access to language models, tools, and reasoning strategies.
-- [Jido Action](https://github.com/agentjido/jido_action) - Define reusable operations with input validation.
-- [Jido Chat](https://github.com/agentjido/jido_chat) - Represent messages and content across chat platforms.
-- [Jido MCP](https://github.com/agentjido/jido_mcp) - Connect agents to Model Context Protocol servers and expose their tools as actions.
-- [Jido Signal](https://github.com/agentjido/jido_signal) - Exchange structured events between agents.
-- [Jido Studio](https://github.com/agentjido/jido_studio) - Inspect and debug agents in a Phoenix LiveView dashboard.
+These ten repositories form the scope of the coordinated Jido 3.0 release. Each project has its own version number. Check its dependencies before you select a release.
 
-## Built with Jido and ReqLLM
+| Project | Use it to |
+| --- | --- |
+| [Jido](https://github.com/agentjido/jido) | Build stateful agents and run workflows under OTP supervision. |
+| [Jido Memory](https://github.com/agentjido/jido_memory) | Store and retrieve agent memories through a configurable provider. |
+| [Ash Jido](https://github.com/agentjido/ash_jido) | Generate Jido actions from Ash resources at compile time. |
+| [Jido Connect](https://github.com/agentjido/jido_connect) | Add connectors for external services to an application. |
+| [Jido Harness](https://github.com/agentjido/jido_harness) | Run command-line coding agents through a common Elixir interface. |
+| [Jido Realm](https://github.com/agentjido/jido_realm) | Give agents access to working files, execution environments, and previews. |
+| [Jido Chat](https://github.com/agentjido/jido_chat) | Share message formats and content across chat platforms. |
+| [Jido Studio](https://github.com/agentjido/jido_studio) | Inspect and debug agents in a Phoenix LiveView dashboard. |
+| [Jidoka](https://github.com/agentjido/jidoka) | Define agents, manage tool approvals, and inspect model and tool calls. |
+| [Jidoka UI](https://github.com/agentjido/jidoka_ui) | Build interfaces with reusable Phoenix components. |
+
+## Community projects
+
+These groups show which packages each project uses directly. Some projects use earlier versions of Jido. Check the project's dependencies for V3 compatibility.
+
+### Built with Jido and ReqLLM
 
 - [Loomkin](https://github.com/pass-agent/loomkin) - Coordinate teams of coding agents and keep a record of their decisions.
 - [Vibe](https://github.com/elixir-vibe/vibe) - Run a local coding agent from a terminal or a LiveView console.
 - [Wraft](https://github.com/wraft/wraft) - Create documents from templates and manage their review and approval.
 - [ZAQ](https://github.com/www-zaq-ai/zaq) - Connect teams, agents, and shared knowledge in one workspace.
 
-## Built with Jido
+### Built with Jido
 
 - [ExAutoresearch](https://github.com/chgeuer/ex_autoresearch) - Run experiments in which an agent designs, trains, and compares language models.
 - [Synapse](https://github.com/nshkrdotcom/synapse) - Coordinate agents with signals and workflows, and retain an audit trail.
 
-## Built with ReqLLM
+### Built with ReqLLM
 
 - [Arcana](https://github.com/georgeguimaraes/arcana) - Index documents and retrieve relevant passages for a language model.
 - [Legion](https://github.com/software-mansion/legion) - Run agents that write code to perform tasks inside an Elixir application.
