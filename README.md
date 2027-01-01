@@ -24,7 +24,7 @@ Jido V3 includes actions, signals, and AI reasoning in the core package. Each pr
 ## ReqLLM and LLMDB
 
 - [ReqLLM](https://github.com/agentjido/req_llm) - Call language models, stream responses, and use tools with or without Jido.
-- [LLMDB](https://github.com/agentjido/llmdb) - Look up model capabilities and provider metadata.
+- [LLMDB](https://github.com/agentjido/llmdb) - Look up model capabilities and provider metadata. Compare models in [LLMCatalog](https://llmcatalog.dev).
 
 ## Project directory
 
