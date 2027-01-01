@@ -30,10 +30,11 @@ Jido V3 includes actions, signals, and AI reasoning in the core package. Each pr
 
 Browse projects by dependency. See the [source files](SOURCES.md) for details. Some projects use earlier versions of Jido.
 
-- [Built with Jido and ReqLLM](#built-with-jido-and-reqllm) (44)
-- [Built with Jido](#built-with-jido) (82)
-- [Built with ReqLLM](#built-with-reqllm) (148)
+- [Built with Jido and ReqLLM](#built-with-jido-and-reqllm) (45)
+- [Built with Jido](#built-with-jido) (91)
+- [Built with ReqLLM](#built-with-reqllm) (176)
 - [Built with LLMDB](#built-with-llmdb) (7)
+- [Integrations and examples](#integrations-and-examples) (12)
 - [Public code examples](#public-code-examples) (16)
 - [Hex packages](#hex-packages) (8)
 - [Chat adapters](#chat-adapters) (8)
@@ -57,6 +58,7 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [elixir-vibe/tilde](https://github.com/elixir-vibe/tilde) - Experimental semantic agent console for Elixir.
 - [elixir-vibe/vibe](https://github.com/elixir-vibe/vibe) - Run a local coding agent from a terminal or a LiveView console.
 - [ghuntley/slopdimension](https://github.com/ghuntley/slopdimension) - Anonymous real-time chat organized by topic.
+- [heddlehq/integrations](https://github.com/heddlehq/integrations) - Connect Jido agents to Heddle workflows. The integration pins Jido 3.0.0-beta.3 and uses ReqLLM.
 - [hfiguera/obscura_jido_example](https://github.com/hfiguera/obscura_jido_example) - Privacy-safe Jido support agent example using Obscura, Phoenix LiveView, and OpenAI.
 - [jainnayan90/ad_butler](https://github.com/jainnayan90/ad_butler) - LiveView application for managing Meta ads.
 - [johnwesonga/jido_phx](https://github.com/johnwesonga/jido_phx) - Phoenix LiveView example for Jido agents.
@@ -94,6 +96,8 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 
 - [acoyfellow/edit](https://github.com/acoyfellow/edit) - A small, approval-first Pi tool for safe, checked code changes.
 - [acoyfellow/jido-cartographer](https://github.com/acoyfellow/jido-cartographer) - Map public GitHub repositories with one Jido agent per source file on the BEAM.
+- [agentjido/skills](https://github.com/agentjido/skills) - Evaluate coding agent skills with Jido Harness in the Dojo and evaluation tools.
+- [agoodway/goodbase](https://github.com/agoodway/goodbase) - Start a Phoenix application with team accounts and background jobs. Uses Jido Signal and tests with Jido Action.
 - [agoodway/goodwizard](https://github.com/agoodway/goodwizard) - Clone of nanoclaw in Elixir.
 - [appunite/au-llm-chat](https://github.com/appunite/au-llm-chat) - Companion repository for - Integrating Generative AI into Elixir-based applications by using the Jido agentic framework.
 - [AshGhannam/api-integration-bots](https://github.com/AshGhannam/api-integration-bots) - Autonomous API Integration Bot Platform built with Elixir, Phoenix, Ash Framework, and Jido agents.
@@ -121,6 +125,7 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [djcarpe/jido_swarm](https://github.com/djcarpe/jido_swarm) - Run a variable number of Jido agents as a swarm.
 - [dl-alexandre/casein](https://github.com/dl-alexandre/casein) - Manage agent sessions, annotations, and alerts in a shared workspace.
 - [dl-alexandre/jido_orchestrator](https://github.com/dl-alexandre/jido_orchestrator) - Agent-facing TUI and orchestrator for durable SSH/tmux-backed work sessions.
+- [eduardperreca/undoc](https://github.com/eduardperreca/undoc) - Convert PDFs, office files, and HTML to Markdown with optional Jido actions.
 - [elimydlarz/jido_gralkor](https://github.com/elimydlarz/jido_gralkor) - Jido plugin and actions that adapt the Gralkor memory server into a Jido agent.
 - [EvanOman/hello-jido](https://github.com/EvanOman/hello-jido) - Research agent built with Jido.
 - [Event-Horizon-Stories/helios_fleet](https://github.com/Event-Horizon-Stories/helios_fleet) - A Jido tutorial series about autonomous deep-space probes, relay skiffs, and command hulls pushing into the dark under light-lag.
@@ -139,6 +144,7 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [mattneel/elixos](https://github.com/mattneel/elixos) - The Elixir operating system.
 - [mjason/long](https://github.com/mjason/long) - Standalone agent runtime with a chat interface.
 - [Munksgaard/jido_storage_ecto](https://github.com/Munksgaard/jido_storage_ecto) - PostgreSQL storage adapter for Jido.
+- [NakamaDevs/koba-legacy](https://github.com/NakamaDevs/koba-legacy) - Track software delivery tickets and supporting evidence with Jido 3.0.0-beta.3 and Jido Studio.
 - [North-Shore-AI/nsai_llm](https://github.com/North-Shore-AI/nsai_llm) - Shared language model actions for NSAI runtimes.
 - [nshkrdotcom/app_kit](https://github.com/nshkrdotcom/app_kit) - Shared libraries for the nshkr platform.
 - [nshkrdotcom/citadel](https://github.com/nshkrdotcom/citadel) - The command and control layer for the AI-powered enterprise.
@@ -148,6 +154,7 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [nshkrdotcom/stack_lab](https://github.com/nshkrdotcom/stack_lab) - Local environment for testing distributed applications.
 - [nshkrdotcom/synapse](https://github.com/nshkrdotcom/synapse) - Coordinate agents with signals and workflows, and retain an audit trail.
 - [nshkrdotcom/synapse_ai](https://github.com/nshkrdotcom/synapse_ai) - Synapse integration for altar_ai - SDK-backed LLM providers for multi-agent workflows with automatic fallback, signal handlers, and workflow actions.
+- [osintowl/sprouts_data](https://github.com/osintowl/sprouts_data) - Access the SproutsData API from agents through optional Jido actions.
 - [pcharbon70-leco/rubber-duck](https://github.com/pcharbon70-leco/rubber-duck) - An agentic coding assistant written in Elixir.
 - [pcharbon70/ash_game_server](https://github.com/pcharbon70/ash_game_server) - A gaming server for the Ash framework implementing the ECS design as a declarative DSL.
 - [pcharbon70/jido_ants](https://github.com/pcharbon70/jido_ants) - An self-learning colony of ants (a.k.a. agents) working together to gather nutrients.
@@ -163,6 +170,7 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [rndubs/jido-hpc](https://github.com/rndubs/jido-hpc) - Jido agents and Slurm tasks for computing clusters.
 - [Rodeoclash/doc-test](https://github.com/Rodeoclash/doc-test) - Backend example with a Jido dependency.
 - [rodesousa/elixness](https://github.com/rodesousa/elixness) - Translate Elixir module documentation.
+- [rzcastilho/autonomous](https://github.com/rzcastilho/autonomous) - Run a development workflow from written specifications through implementation with Jido Harness.
 - [sara-dev12/jido](https://github.com/sara-dev12/jido) - Mirror of agentjido/jido.
 - [solum-org/solum](https://github.com/solum-org/solum) - Autonomous agents on the BEAM.
 - [squillo/aph-jido](https://github.com/squillo/aph-jido) - Experimental notarization plugin for Jido.
@@ -173,7 +181,10 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [treere/jtre](https://github.com/treere/jtre) - Multi-agent chat application built with Phoenix and Jido.
 - [treetopdevs/jido_coordinator](https://github.com/treetopdevs/jido_coordinator) - Multi-agent coordination primitives for Jido.
 - [vicyap/theseus](https://github.com/vicyap/theseus) - Software development experiment with AI-generated code.
+- [WeiYiAcc/jido-service](https://github.com/WeiYiAcc/jido-service) - Serve conversations over HTTP and MCP with Jido 3.0.0-beta.3, Jido Memory, Ash Jido, and Jido Harness.
+- [www-zaq-ai/jido_chat_mattermost](https://github.com/www-zaq-ai/jido_chat_mattermost) - Connect Jido Chat agents to Mattermost bots.
 - [youfun/jido_code](https://github.com/youfun/jido_code) - A Jido agentic coding assistant (TUI).
+- [youfun/jido_droid](https://github.com/youfun/jido_droid) - Run the Factory Droid CLI through a Jido Harness adapter.
 
 ### Built with ReqLLM
 
@@ -187,6 +198,7 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [alejolcc/rescutex](https://github.com/alejolcc/rescutex) - Phoenix application for pets with AI and cloud storage features.
 - [Alergeek-Ventures/firmowid](https://github.com/Alergeek-Ventures/firmowid) - Open-source system for Polish businesses: KSeF e-invoicing, automatic bank transaction matching, and time tracking.
 - [alexdesousa/planck](https://github.com/alexdesousa/planck) - OTP-native multi-agentic system libraries and assistant. One goal, many experts.
+- [alvarogirona/lidl-chef](https://github.com/alvarogirona/lidl-chef) - Search a recipe collection with embeddings and local language models.
 - [amanjyotib45/lemieux](https://github.com/amanjyotib45/lemieux) - Terminal coding agent and Elixir library.
 - [andr-ec/ash_req_llm](https://github.com/andr-ec/ash_req_llm) - Chat application with Ash and persistent agent state.
 - [andreasronge/ptc_runner](https://github.com/andreasronge/ptc_runner) - Run programmable workflows with language models.
@@ -198,6 +210,7 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [BinaryMuse/athanor](https://github.com/BinaryMuse/athanor) - Experiment harness on the BEAM; written for AI research, flexible enough for any systematic experimentation.
 - [Bluetab/td-ai](https://github.com/Bluetab/td-ai) - Text completion and embedding services.
 - [bluzky/asistant-demo](https://github.com/bluzky/asistant-demo) - LiveView demo for read-only queries about orders.
+- [boxxxie/jev_dsl](https://github.com/boxxxie/jev_dsl) - Define evaluation contracts and cache results from ReqLLM evaluations.
 - [bradleygolden/ash_agent](https://github.com/bradleygolden/ash_agent) - Build agents with Ash resources.
 - [bradleygolden/ash_agent_tools](https://github.com/bradleygolden/ash_agent_tools) - Add tool calling to AshAgent.
 - [bradleygolden/puck](https://github.com/bradleygolden/puck) - AI Agent primitives for Elixir.
@@ -207,8 +220,11 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [c2bw/xeba](https://github.com/c2bw/xeba) - Self-hosted Telegram AI companion with conversation memory and autonomous messaging.
 - [cash-mckeeman/req_managed_agents](https://github.com/cash-mckeeman/req_managed_agents) - Elixir client for Managed Agents — Provider runs the loop, your tools run locally. Currently targeting Claude Managed Agents and Bedrock Agent Core.
 - [chaba-dev/kodo](https://github.com/chaba-dev/kodo) - Coding agent.
+- [chanphiromsok/ex](https://github.com/chanphiromsok/ex) - Phoenix application with an Ash JSON API and a ReqLLM dependency.
 - [cleaver/open_dev_coach_ex](https://github.com/cleaver/open_dev_coach_ex) - A developer helper AI agent application.
+- [cocoa-xu/phx.page](https://github.com/cocoa-xu/phx.page) - Run Elixir and Phoenix LiveView in a browser with an integrated development environment.
 - [Code-My-Spec/market_my_spec](https://github.com/Code-My-Spec/market_my_spec) - Marketing strategy plugin for Claude Code.
+- [codyjroberts/legion](https://github.com/codyjroberts/legion) - Experimental agent that generates and runs Elixir code without a sandbox.
 - [cristianodabc/aludel](https://github.com/cristianodabc/aludel) - Phoenix-native LLM evaluation, prompt testing, model comparison, red teaming, and observability for Elixir.
 - [cristianodabc/dialekt](https://github.com/cristianodabc/dialekt) - AI language tutor with CEFR enforcement, formal/informal register, and native-phonetic transliteration.
 - [dannote/phoenix_streamdown](https://github.com/dannote/phoenix_streamdown) - Streaming markdown renderer for Phoenix LiveView, optimized for LLM output.
@@ -217,6 +233,7 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [deepfates/cantrip](https://github.com/deepfates/cantrip) - the extensible, customizable, self-documenting, real-time multi-agent computing environment.
 - [deepfates/imp](https://github.com/deepfates/imp) - declarative self-improving language-model programs for Elixir 😇.
 - [dvadell/branched_llm](https://github.com/dvadell/branched_llm) - Create branches in ReqLLM conversations.
+- [edlontech/dsxir](https://github.com/edlontech/dsxir) - Build and optimize language model programs in Elixir with an optional ReqLLM adapter.
 - [edlontech/lextract](https://github.com/edlontech/lextract) - LLM-powered text extraction library for Elixir.
 - [edlontech/mnemosyne](https://github.com/edlontech/mnemosyne) - An Agentic memory library written in Elixir.
 - [eiger-code/ex-accentone](https://github.com/eiger-code/ex-accentone) - Extract a color palette from an image with an LLM vision model — in the cloud or on your own machine.
@@ -225,6 +242,7 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [elixir-lotus/lotus_web](https://github.com/elixir-lotus/lotus_web) - LiveView-powered BI interface for Phoenix — SQL editor, dashboards, charts, and AI query assistant. No separate deployment needed.
 - [elixir-vibe/llm_proxy](https://github.com/elixir-vibe/llm_proxy) - Self-hosted, Elixir-native alternative to LiteLLM: one API for multi-provider routing, fallbacks, budgets, keys, and observability.
 - [elixir-vibe/pi-elixir](https://github.com/elixir-vibe/pi-elixir) - BEAM runtime tools for pi — connects to the running Elixir app via Tidewave.
+- [emanoelims/acervo](https://github.com/emanoelims/acervo) - Organize, search, and analyze library collections in Phoenix.
 - [flirtual/flirtual](https://github.com/flirtual/flirtual) - The first VR dating app.
 - [FoundryStack/foundry](https://github.com/FoundryStack/foundry) - Foundry is the governed development environment for complex domain platforms.
 - [fredguth/kino_promptbuddy](https://github.com/fredguth/kino_promptbuddy) - Livebook smart cell for pair programming with language models.
@@ -239,15 +257,19 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [georgeguimaraes/tribunal-juror](https://github.com/georgeguimaraes/tribunal-juror) - Phoenix LiveView showcase for the tribunal LLM evaluation library.
 - [GES233/PurpleChonkyWhale](https://github.com/GES233/PurpleChonkyWhale) - Agent harness and example applications.
 - [getminga/minga](https://github.com/getminga/minga) - A programmable workbench where text is the interface. Native macOS and terminal editor on the Erlang VM for code and parallel AI agents.
+- [gilbertwong96/tool_call](https://github.com/gilbertwong96/tool_call) - Generate tool schemas from Elixir specifications and documentation. The benchmark uses ReqLLM.
 - [glific/glific](https://github.com/glific/glific) - The Main application that provides the core interface via the glific APIs.
 - [glossia/glossia](https://github.com/glossia/glossia) - Open-source language OS for continuous localization.
 - [gofenix/nex-agent](https://github.com/gofenix/nex-agent) - Your own self-evolving AI agent powered by Elixir/OTP.
+- [guttenbergovitz/ravner](https://github.com/guttenbergovitz/ravner) - Monitor domains, applications, and repositories for operational and security issues.
 - [hattoriai/tayori](https://github.com/hattoriai/tayori) - Publish product updates in Phoenix applications.
 - [hawkyre/agentix](https://github.com/hawkyre/agentix) - Build agent systems with LiveView.
 - [heddlehq/Heddle](https://github.com/heddlehq/Heddle) - High-performance workflow platform for real-time data orchestration. Scalable by design, fault-tolerant by nature, and built for complex business logic.
 - [hellcoderz/coding_agent_ex](https://github.com/hellcoderz/coding_agent_ex) - Library for building a coding agent harness.
 - [herissondev/herisson.dev](https://github.com/herissondev/herisson.dev) - Mon portfolio / blog !.
 - [houllette/lemieux](https://github.com/houllette/lemieux) - Terminal coding agent and Elixir library.
+- [houllette/lemieux_systemone_compaction](https://github.com/houllette/lemieux_systemone_compaction) - Reduce the cost of model context for the Lemieux coding agent.
+- [Ixway-Labs/ixway](https://github.com/Ixway-Labs/ixway) - Track model requests, costs, and policies through a shared AI gateway.
 - [jasondoggart/jasondoggart](https://github.com/jasondoggart/jasondoggart) - Archive and organize source material.
 - [jfranciscosousa/atlas](https://github.com/jfranciscosousa/atlas) - Elixir API in a multi-application repository.
 - [Jindequan/AIBrain](https://github.com/Jindequan/AIBrain) - An ai agent for you, built with elixir.
@@ -256,9 +278,11 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [jmanhype/req_llm_gateway](https://github.com/jmanhype/req_llm_gateway) - OpenAI-compatible LLM proxy with telemetry and multi-provider routing.
 - [joelhooks/koko](https://github.com/joelhooks/koko) - Elixir agent that lives alongside joelclaw. Listens, learns, does work.
 - [josefrichter/townsquare-crowd](https://github.com/josefrichter/townsquare-crowd) - Simulate a town square with autonomous agents.
+- [kuwa72/smap](https://github.com/kuwa72/smap) - Experiment with agents that modify their own code on the BEAM.
 - [lawik/epix](https://github.com/lawik/epix) - Experimental harnessing.
 - [lexlapax/loopex](https://github.com/lexlapax/loopex) - Durable coding-agent loops, built on the BEAM/ elixir.
 - [lostbean/req_cassette](https://github.com/lostbean/req_cassette) - VCR-style record-and-replay library for Req HTTP client.
+- [lukegalea/ash-coding-harness](https://github.com/lukegalea/ash-coding-harness) - Run a coding agent with a budget and human approval for each task.
 - [lukegalea/ash_agent](https://github.com/lukegalea/ash_agent) - Build agents with Ash resources.
 - [lukegalea/ash_enterprise](https://github.com/lukegalea/ash_enterprise) - A reference Ash/Phoenix enterprise application template.
 - [lukegalea/ash_judgments](https://github.com/lukegalea/ash_judgments) - Ask a model a declared, typed question, record the answer with its provenance, and let a decision table or a person decide what it counts for.
@@ -273,21 +297,31 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [mxgrn/lazyparrot](https://github.com/mxgrn/lazyparrot) - Flash-cards with smart repetition in Telegram.
 - [mxgrn/octomocto](https://github.com/mxgrn/octomocto) - Phoenix application with accounts and achievements.
 - [mxgrn/understudy](https://github.com/mxgrn/understudy) - A Gettext backend that translates missing messages with an LLM and caches the result.
+- [nessamurmur/grow_assist](https://github.com/nessamurmur/grow_assist) - Experiment with LangChain and ReqLLM in an Elixir prototype.
 - [nornscode/norns-sdk-elixir](https://github.com/nornscode/norns-sdk-elixir) - Norns SDK for Elixir.
 - [nshkrdotcom/gepa_ex](https://github.com/nshkrdotcom/gepa_ex) - Optimize model prompts with evolutionary search.
 - [nshkrdotcom/req_llm_zai](https://github.com/nshkrdotcom/req_llm_zai) - Use Z.AI GLM models with ReqLLM.
+- [nyo16/caliper](https://github.com/nyo16/caliper) - Collect BEAM metrics with optional support for ReqLLM telemetry.
 - [obutuz/swarmshield](https://github.com/obutuz/swarmshield) - Firewall for AI agents.
 - [OtaviOuu/busca_estagio_ash](https://github.com/OtaviOuu/busca_estagio_ash) - monitora vagas de estágio em sites de universitários (USP EESC, USP ICMC, USP FEARP, UFMG ICEX, ...).
 - [OtaviOuu/so2_float](https://github.com/OtaviOuu/so2_float) - historical price analysis platform for SO2 skins.
+- [parlant/harness](https://github.com/parlant/harness) - Run a local coding agent from a terminal or browser with an Elixir daemon.
 - [pawel-dubiel/AgentMachine](https://github.com/pawel-dubiel/AgentMachine) - Elixir agent runtime for building controlled AI workflows with scoped tools, explicit permissions, MCP support, and auditable execution.
 - [pluralsh/console](https://github.com/pluralsh/console) - Plural's All-In-One Control Plane for Kubernetes Management.
+- [pluralsh/plural](https://github.com/pluralsh/plural) - Manage Kubernetes deployments. The project pins a fork of ReqLLM.
 - [pxp9/try_nerves](https://github.com/pxp9/try_nerves) - a repo for trying nerves.
+- [ragentic-io/manifests](https://github.com/ragentic-io/manifests) - Browse a Git catalog of developer platforms, model providers, agents, and teams.
 - [regents-ai/ash-template](https://github.com/regents-ai/ash-template) - The Regent product template: design system, codebase structure and agent skills every Regent site derives from.
+- [rellen/rescord](https://github.com/rellen/rescord) - Keep records of animals, care, and staff activity at a rescue or shelter.
 - [reposit-bot/reposit](https://github.com/reposit-bot/reposit) - A knowledge-sharing platform where AI agents can contribute solutions, search for similar problems, and improve collectively through voting.
 - [RESTAR-inc/brainless](https://github.com/RESTAR-inc/brainless) - Query a media library with retrieval-augmented generation.
 - [robertluiz/ElixirClaw](https://github.com/robertluiz/ElixirClaw) - Agent runtime for Elixir applications.
+- [rodesousa/roda](https://github.com/rodesousa/roda) - Manage conversations, audio processing, and prompts in an Elixir application.
+- [rodesousa/scrollcards](https://github.com/rodesousa/scrollcards) - Build a personal scrolling feed from selected articles, links, and RSS feeds.
+- [RoyalMist/mam-code](https://github.com/RoyalMist/mam-code) - Phoenix coding application with Ash authentication and ReqLLM.
 - [ruaylabs/melocoton](https://github.com/ruaylabs/melocoton) - Simple database client.
 - [sagents-ai/sagents](https://github.com/sagents-ai/sagents) - Interactive agents with OTP supervision and middleware.
+- [samrat/octoroom](https://github.com/samrat/octoroom) - Add voice and video to Phoenix apps. The agents package uses ReqLLM.
 - [schemeway/llm-app](https://github.com/schemeway/llm-app) - Agent library with message history, Bedrock, and Ollama support.
 - [ScriptKittyOS/Trinity](https://github.com/ScriptKittyOS/Trinity) - Personal assistant with local memory.
 - [seanchatmangpt/ash_a2a](https://github.com/seanchatmangpt/ash_a2a) - A2A Protocol for the Ash Framework.
@@ -308,6 +342,7 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [teacherspace/langfuse_evals](https://github.com/teacherspace/langfuse_evals) - Evaluate observability for generative AI applications.
 - [team-alembic/ash_training](https://github.com/team-alembic/ash_training) - Ash Framework training labs.
 - [The-Verscienta/kiln_cms](https://github.com/The-Verscienta/kiln_cms) - An elixir cms.
+- [ThePJMP/reportes-cm](https://github.com/ThePJMP/reportes-cm) - Analyze church attendance, generate weekly summaries, and ask questions about Church Metrics data.
 - [TomBers/dialectic](https://github.com/TomBers/dialectic) - Map knowledge and explore connections between ideas.
 - [TomBers/grid_media_manager](https://github.com/TomBers/grid_media_manager) - LiveView workflow for creating media from text.
 - [TomBers/scidoc](https://github.com/TomBers/scidoc) - Experiment in Science Doc rendering.
@@ -322,9 +357,13 @@ Browse projects by dependency. See the [source files](SOURCES.md) for details. S
 - [vinibrsl/gut](https://github.com/vinibrsl/gut) - Use LLM judgment in regular Elixir control flow.
 - [vladmaraev/scaped](https://github.com/vladmaraev/scaped) - Group recording pipeline with Azure and Ollama integrations.
 - [vxpipe/vxpipe](https://github.com/vxpipe/vxpipe) - Self-hostable voice agents platform. Opensource.
+- [wardrik-dev/wardrik](https://github.com/wardrik-dev/wardrik) - Run agents on a shared server with rate limits and model failover.
+- [waynehamadi/req-llm-datacircle](https://github.com/waynehamadi/req-llm-datacircle) - Give agents four tools to search and compare data providers through the Datacircle API.
 - [wcp1231/prehen](https://github.com/wcp1231/prehen) - Elixir-Based AI Agent.
 - [wir-drei-digital/nexus](https://github.com/wir-drei-digital/nexus) - Headless CMS powered by Elixir/Phoenix.
 - [yauritux/reqllm_demo](https://github.com/yauritux/reqllm_demo) - Simple demo on how to use ReqLLM as your LLM proxy.
+- [Young-Scandinavians-Club/ysc.org](https://github.com/Young-Scandinavians-Club/ysc.org) - Manage club memberships and events. The query console uses ReqLLM for AI queries.
+- [zblanco/runic_ai](https://github.com/zblanco/runic_ai) - Experiment with language model calls in Runic workflows.
 
 ### Built with LLMDB
 
@@ -337,6 +376,23 @@ These projects use the model catalog independently of Jido and ReqLLM in the fil
 - [matteing/opal](https://github.com/matteing/opal) - A smol coding agent in Elixir.
 - [trento-project/web](https://github.com/trento-project/web) - The companion web app for SUSE Linux Enterprise Server for SAP Applications.
 - [youfun/Handbean](https://github.com/youfun/Handbean) - Local AI agent on Elixir/OTP — LiveView and Android /iOS hosts.
+
+### Integrations and examples
+
+These projects provide adapters, guides, or examples. Some use Jido or ReqLLM through another library.
+
+- [alvera-ai/atomic-fi](https://github.com/alvera-ai/atomic-fi) - Extract structured data from payment documents with ReqLLM and a local Ollama model.
+- [barnabasJ/jido_document](https://github.com/barnabasJ/jido_document) - Edit Markdown documents with history and recovery. Includes examples for Jido skills and commands.
+- [bradleygolden/ash_agent_mcp](https://github.com/bradleygolden/ash_agent_mcp) - Test how an Ash agent calls MCP tools through the ReqLLM backend.
+- [chgeuer/jido_sessions](https://github.com/chgeuer/jido_sessions) - Import and compare coding agent sessions in a common format used by Copilot LiveView.
+- [chgeuer/jido_tool_renderers](https://github.com/chgeuer/jido_tool_renderers) - Render coding agent tool calls and session events in Phoenix LiveView.
+- [dl-alexandre/apple_intents_jido](https://github.com/dl-alexandre/apple_intents_jido) - Connect Apple App Intents to Jido actions with previews and approvals.
+- [elixir-composer/composer_jido](https://github.com/elixir-composer/composer_jido) - Generate Elixir projects from the examples on jido.run with Composer recipes.
+- [ideia4it/openui](https://github.com/ideia4it/openui) - Build a LiveView chat interface with Jido AI actions and ReqLLM tools.
+- [lawik/try_hailo](https://github.com/lawik/try_hailo) - Use ReqLLM conversations and tools with a Hailo accelerator on a Raspberry Pi 5.
+- [nshkrdotcom/inference](https://github.com/nshkrdotcom/inference) - Connect inference clients to ReqLLM through an adapter and a runnable example.
+- [nshkrdotcom/switchyard](https://github.com/nshkrdotcom/switchyard) - Inspect Jido runs, sessions, and access grants in a terminal dashboard.
+- [refpath/sigil_guard](https://github.com/refpath/sigil_guard) - Check tool inputs and results in Jido actions and ReqLLM callbacks.
 
 ### Public code examples
 

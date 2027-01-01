@@ -20,6 +20,7 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | elixir-vibe/tilde | [Jido + ReqLLM](https://github.com/elixir-vibe/tilde/blob/9d4aa53b8f029a3f315b14bca78cd0bce7c8f3ac/mix.exs) |
 | elixir-vibe/vibe | [Jido + ReqLLM](https://github.com/elixir-vibe/vibe/blob/078e617283fe9b8481eb3f6eb30159895be674bd/mix.exs) |
 | ghuntley/slopdimension | [Jido + ReqLLM](https://github.com/ghuntley/slopdimension/blob/47e628bc4bc051576b3c58e41f5a2655364ba08e/mix.exs) |
+| heddlehq/integrations | [jido + req_llm](https://github.com/heddlehq/integrations/blob/b75df1b72492fdf695d088ce96688942d25b2591/integrations/jido/mix.exs) |
 | hfiguera/obscura_jido_example | [Jido + ReqLLM](https://github.com/hfiguera/obscura_jido_example/blob/a44710eba104ef3bcd3a593382032ff357945f16/mix.exs) |
 | jainnayan90/ad_butler | [Jido + ReqLLM](https://github.com/jainnayan90/ad_butler/blob/a23a0933c19cae9197aa3ba4cb761e47d5cd8e61/mix.exs) |
 | johnwesonga/jido_phx | [Jido + ReqLLM](https://github.com/johnwesonga/jido_phx/blob/ff2b21563b745cb31289e5fd07b721fdff84807b/mix.exs) |
@@ -59,6 +60,8 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | --- | --- |
 | acoyfellow/edit | [Jido](https://github.com/acoyfellow/edit/blob/5d78c85e506f95edace0e9d5bfc730d22c9fb622/mix.exs) |
 | acoyfellow/jido-cartographer | [Jido](https://github.com/acoyfellow/jido-cartographer/blob/c8369c5692ce16102bac08274cbf2df252aafcf0/mix.exs) |
+| agentjido/skills | [jido_harness](https://github.com/agentjido/skills/blob/e413ead6aa48096fcb7d85a772dbae1a4d5f8880/dojo/mix.exs) |
+| agoodway/goodbase | [jido_action](https://github.com/agoodway/goodbase/blob/d33c6f5a10555fc0d86390c97cecda696f672d35/app/apps/goodbase_webhooks/mix.exs) · [jido_signal](https://github.com/agoodway/goodbase/blob/d33c6f5a10555fc0d86390c97cecda696f672d35/app/apps/goodbase/mix.exs) |
 | agoodway/goodwizard | [Jido](https://github.com/agoodway/goodwizard/blob/05eb51e5f2d694b71503ebf41f40a1f85c872082/mix.exs) |
 | appunite/au-llm-chat | [Jido](https://github.com/appunite/au-llm-chat/blob/914fa6745154e525845df48c20737398e7479217/apps/appunite_chat/mix.exs) |
 | AshGhannam/api-integration-bots | [Jido](https://github.com/AshGhannam/api-integration-bots/blob/37330758f554557ca35248df364fe520afb887d1/mix.exs) |
@@ -86,6 +89,7 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | djcarpe/jido_swarm | [Jido](https://github.com/djcarpe/jido_swarm/blob/2ae05c4e5b6cf9f6287c2a2bf39d8b5eeaf1c6be/mix.exs) |
 | dl-alexandre/casein | [Jido](https://github.com/dl-alexandre/casein/blob/ac75d8c04d05765bc45253a8939bcdb4190c17f9/mix.exs) |
 | dl-alexandre/jido_orchestrator | [Jido](https://github.com/dl-alexandre/jido_orchestrator/blob/49eb8d17b1ba343fd502197e3d76c585cc1deb52/mix.exs) |
+| eduardperreca/undoc | [jido_action](https://github.com/eduardperreca/undoc/blob/7e638e1d0fc4b1bb71ac1b1d504edeca486bd9e5/mix.exs) |
 | elimydlarz/jido_gralkor | [Jido](https://github.com/elimydlarz/jido_gralkor/blob/ee666f7b114e0a22b0c34adfdae8d4a8274b4e62/mix.exs) |
 | EvanOman/hello-jido | [Jido](https://github.com/EvanOman/hello-jido/blob/5fbacc270ae631a50a5b9222dabfeb3787eb701d/mix.exs) |
 | Event-Horizon-Stories/helios_fleet | [Jido](https://github.com/Event-Horizon-Stories/helios_fleet/blob/ba993ff71facb043d12c7d87318fbaaa35a994d5/03_payload_bay/mix.exs) |
@@ -104,6 +108,7 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | mattneel/elixos | [Jido](https://github.com/mattneel/elixos/blob/c5e820fdfd7619bc26489441da756de10dfb81af/os/mix.exs) |
 | mjason/long | [Jido](https://github.com/mjason/long/blob/3fd9cc6e6159dfc01b94c0d7499d3772bfa4776d/mix.exs) |
 | Munksgaard/jido_storage_ecto | [Jido](https://github.com/Munksgaard/jido_storage_ecto/blob/b7570156e2ac2026f67ed1ba1ec5f517bb1fc094/mix.exs) |
+| NakamaDevs/koba-legacy | [jido + jido_studio](https://github.com/NakamaDevs/koba-legacy/blob/5c04a8219544972b480304d6db589afd6b96dd2b/mix.exs) |
 | North-Shore-AI/nsai_llm | [Jido](https://github.com/North-Shore-AI/nsai_llm/blob/c217a8fae6c4c9d6a693bc6bc8796a0adefddecc/mix.exs) |
 | nshkrdotcom/app_kit | [Jido](https://github.com/nshkrdotcom/app_kit/blob/0699c2a28dd860f618f105e975940a8112ec082c/bridges/mezzanine_bridge/mix.exs) |
 | nshkrdotcom/citadel | [Jido](https://github.com/nshkrdotcom/citadel/blob/81962fc0195d2dcf954683872a84d59799edfedd/core/conformance/mix.exs) |
@@ -113,6 +118,7 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | nshkrdotcom/stack_lab | [Jido](https://github.com/nshkrdotcom/stack_lab/blob/81fc7a40a843b7b4054fb06af4551fda1bfe059f/examples/hive_roundtrip/mix.exs) |
 | nshkrdotcom/synapse | [Jido](https://github.com/nshkrdotcom/synapse/blob/6a75b5a06615c40bace3bfde640a3cf3c75f8881/mix.exs) |
 | nshkrdotcom/synapse_ai | [Jido](https://github.com/nshkrdotcom/synapse_ai/blob/99165e730a180aa7f66c7905eae0f85aedda75a4/mix.exs) |
+| osintowl/sprouts_data | [jido + jido_action](https://github.com/osintowl/sprouts_data/blob/edfd1bc6cfe15d8e8820073a72913762bbe3e76c/mix.exs) |
 | pcharbon70-leco/rubber-duck | [Jido](https://github.com/pcharbon70-leco/rubber-duck/blob/50a8c1702258a1996f6739720157e149361e28da/mix.exs) |
 | pcharbon70/ash_game_server | [Jido](https://github.com/pcharbon70/ash_game_server/blob/29a2d848a1c8e43f4d6fcfd84bbd2975cf6c9152/mix.exs) |
 | pcharbon70/jido_ants | [Jido](https://github.com/pcharbon70/jido_ants/blob/8805efe5d0d25b36b63837980dac8b2f784b4ae8/mix.exs) |
@@ -128,6 +134,7 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | rndubs/jido-hpc | [Jido](https://github.com/rndubs/jido-hpc/blob/449d6f71b5a2e560c5f59a0637713efe0ec14262/mix.exs) |
 | Rodeoclash/doc-test | [Jido](https://github.com/Rodeoclash/doc-test/blob/3c691654100189b591a45096786ebd37460c28f4/backend/mix.exs) |
 | rodesousa/elixness | [Jido](https://github.com/rodesousa/elixness/blob/19ce40a71391e5172769418c964a3537208fc2a5/mix.exs) |
+| rzcastilho/autonomous | [jido + jido_harness](https://github.com/rzcastilho/autonomous/blob/96658d73b4a89efe8d78e3a9266675880fb38903/mix.exs) |
 | sara-dev12/jido | [Jido](https://github.com/sara-dev12/jido/blob/548b2a345765ba33e687341c661bbbcbdda73d94/mix.exs) |
 | solum-org/solum | [Jido](https://github.com/solum-org/solum/blob/e80b8784f4050c508d5525ec4339669e97600f24/mix.exs) |
 | squillo/aph-jido | [Jido](https://github.com/squillo/aph-jido/blob/54be07306a41963f8075263638c71d4682706039/mix.exs) |
@@ -138,7 +145,10 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | treere/jtre | [Jido](https://github.com/treere/jtre/blob/9ce7b7b387f13b92cc42ed5d9a63e43219dab2db/mix.exs) |
 | treetopdevs/jido_coordinator | [Jido](https://github.com/treetopdevs/jido_coordinator/blob/810874faf13a618fad6e02ce5bbf0ff10a9846a3/mix.exs) |
 | vicyap/theseus | [Jido](https://github.com/vicyap/theseus/blob/d9bdb03be5be74848c4884fd9aebd95094e83f9f/chief-of-staff/mix.exs) |
+| WeiYiAcc/jido-service | [jido + jido_memory + ash_jido + jido_harness](https://github.com/WeiYiAcc/jido-service/blob/ce4a7ef8c6548feb9dc2c7945607ca362f47234f/mix.exs) |
+| www-zaq-ai/jido_chat_mattermost | [jido_chat](https://github.com/www-zaq-ai/jido_chat_mattermost/blob/93025d5205e070eebbecf89e539d32bdf1fde3ff/mix.exs) |
 | youfun/jido_code | [Jido](https://github.com/youfun/jido_code/blob/03efe8ebb15b654aabf62d7ec69bb7e76b16ad4b/mix.exs) |
+| youfun/jido_droid | [jido_harness](https://github.com/youfun/jido_droid/blob/a6061063adb225a73cedb3d3be84fa7d3fb510e9/mix.exs) |
 
 ## Built with ReqLLM
 
@@ -154,6 +164,7 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | alejolcc/rescutex | [ReqLLM](https://github.com/alejolcc/rescutex/blob/a6046d3f5859aec3ba11c8a5c45c575a9441e1e3/mix.exs) |
 | Alergeek-Ventures/firmowid | [ReqLLM](https://github.com/Alergeek-Ventures/firmowid/blob/eb86e1b31693cae8f0216ceeed1e239f9030d6c5/mix.exs) |
 | alexdesousa/planck | [ReqLLM](https://github.com/alexdesousa/planck/blob/d9a8fb7d9e81e83cbf0ce63c9e74da773fb3eaaf/planck_ai/mix.exs) |
+| alvarogirona/lidl-chef | [req_llm](https://github.com/alvarogirona/lidl-chef/blob/3d880d553e94c212f1b04f362e23dfa405704354/mix.exs) |
 | amanjyotib45/lemieux | [ReqLLM](https://github.com/amanjyotib45/lemieux/blob/6956241b26d92bf8f727dbc2176db2866badb2a8/mix.exs) |
 | andr-ec/ash_req_llm | [ReqLLM](https://github.com/andr-ec/ash_req_llm/blob/b0ce953569af9494e8c9a4a9080dcc7a7a2645c9/mix.exs) |
 | andreasronge/ptc_runner | [ReqLLM](https://github.com/andreasronge/ptc_runner/blob/4bd4d5f37e43efb0553fb30751c4d2545273be81/mix.exs) |
@@ -165,6 +176,7 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | BinaryMuse/athanor | [ReqLLM](https://github.com/BinaryMuse/athanor/blob/ffc05e8978460b117113c19b585bb5bfaad83319/apps/athanor/mix.exs) |
 | Bluetab/td-ai | [ReqLLM](https://github.com/Bluetab/td-ai/blob/257e4e13009e31378c771177009265e983e08635/mix.exs) |
 | bluzky/asistant-demo | [ReqLLM](https://github.com/bluzky/asistant-demo/blob/e6df61002557dd77188a625ffdb2ee29d71c973f/mix.exs) |
+| boxxxie/jev_dsl | [req_llm](https://github.com/boxxxie/jev_dsl/blob/5bc4dc9b2ae48cc261599d818d67726313e8594a/mix.exs) |
 | bradleygolden/ash_agent | [ReqLLM](https://github.com/bradleygolden/ash_agent/blob/c0246f0d464e3cae0b1127f06489415b0cd7822b/mix.exs) |
 | bradleygolden/ash_agent_tools | [ReqLLM](https://github.com/bradleygolden/ash_agent_tools/blob/7ca9c90722c005ef8b382ad96dacfea5290cf1cf/mix.exs) |
 | bradleygolden/puck | [ReqLLM](https://github.com/bradleygolden/puck/blob/ae323c6111e58f2d9897c918e6b6d778a7158fab/mix.exs) |
@@ -174,8 +186,11 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | c2bw/xeba | [ReqLLM](https://github.com/c2bw/xeba/blob/ea52f10affdc43d084c252ebd14daacbc0da29e0/mix.exs) |
 | cash-mckeeman/req_managed_agents | [ReqLLM](https://github.com/cash-mckeeman/req_managed_agents/blob/362b241b5dc65da34ad1dbeb3379924525aa6f59/req_managed_agents/mix.exs) |
 | chaba-dev/kodo | [ReqLLM](https://github.com/chaba-dev/kodo/blob/b9f1d0769b75d5a5f2b19b47441913243f148187/mix.exs) |
+| chanphiromsok/ex | [req_llm](https://github.com/chanphiromsok/ex/blob/42a5e8806f6e697dde067f7bc89ffc868ee71125/mix.exs) |
 | cleaver/open_dev_coach_ex | [ReqLLM](https://github.com/cleaver/open_dev_coach_ex/blob/79054c5b7cf032a8bfeeb2567e9973efb14f5cf2/mix.exs) |
+| cocoa-xu/phx.page | [req_llm](https://github.com/cocoa-xu/phx.page/blob/b6703c3ed2efd631fc52fbb23209d0c9a2974d8c/app/mix.exs) |
 | Code-My-Spec/market_my_spec | [ReqLLM](https://github.com/Code-My-Spec/market_my_spec/blob/35fa2d2bc88f4cf9bc8a80f2016f6c7b543faf5d/mix.exs) |
+| codyjroberts/legion | [req_llm](https://github.com/codyjroberts/legion/blob/51c18c9f249550a9bc2b8e6fd5e28a055cab2065/mix.exs) |
 | cristianodabc/aludel | [ReqLLM](https://github.com/cristianodabc/aludel/blob/b021301982e4346403a57dbd3f84186c8c34bb77/mix.exs) |
 | cristianodabc/dialekt | [ReqLLM](https://github.com/cristianodabc/dialekt/blob/c9a56dacd6083d6827e21d0dc817f107c2af96f2/mix.exs) |
 | dannote/phoenix_streamdown | [ReqLLM](https://github.com/dannote/phoenix_streamdown/blob/4757f76e809e6fedc6c67f5463f6f701733087ee/example/mix.exs) |
@@ -184,6 +199,7 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | deepfates/cantrip | [ReqLLM](https://github.com/deepfates/cantrip/blob/38647c80a89dc080bb547633217cd0ba93dca410/mix.exs) |
 | deepfates/imp | [ReqLLM](https://github.com/deepfates/imp/blob/748317dfa75b27ed387e962d64994c4922f9d8f2/mix.exs) |
 | dvadell/branched_llm | [ReqLLM](https://github.com/dvadell/branched_llm/blob/9c9f23e0a176720c932dd89746bccaaae5f11d07/mix.exs) |
+| edlontech/dsxir | [req_llm](https://github.com/edlontech/dsxir/blob/9c495c13d0ec4539976949a0f2f5f1b484fc25f6/mix.exs) |
 | edlontech/lextract | [ReqLLM](https://github.com/edlontech/lextract/blob/de81b0e7a7916f12efb07dc16a11b21003a3d27e/mix.exs) |
 | edlontech/mnemosyne | [ReqLLM](https://github.com/edlontech/mnemosyne/blob/09c4b24083a417dd297e4a0b86afec11982f5481/mix.exs) |
 | eiger-code/ex-accentone | [ReqLLM](https://github.com/eiger-code/ex-accentone/blob/a0aad5ac90f331a6eb6aeda50fb5545ef6bcb36b/mix.exs) |
@@ -192,6 +208,7 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | elixir-lotus/lotus_web | [ReqLLM](https://github.com/elixir-lotus/lotus_web/blob/fb55addd11bc2cfac1b030758e6020943035cfac/mix.exs) |
 | elixir-vibe/llm_proxy | [ReqLLM](https://github.com/elixir-vibe/llm_proxy/blob/1c983834ef4c6f2deca5d4d9f88df927badd802c/mix.exs) |
 | elixir-vibe/pi-elixir | [ReqLLM](https://github.com/elixir-vibe/pi-elixir/blob/b7840b1ae491e06f100ca436dca3fbaafb37d193/packages/bridge/mix.exs) |
+| emanoelims/acervo | [req_llm](https://github.com/emanoelims/acervo/blob/70d542168fb68fc3983782b469fc6b29322c12b7/mix.exs) |
 | flirtual/flirtual | [ReqLLM](https://github.com/flirtual/flirtual/blob/757413bab079e5ea98af068c3a1f730042c32803/apps/api/mix.exs) |
 | FoundryStack/foundry | [ReqLLM](https://github.com/FoundryStack/foundry/blob/f210f3710687251965a05d6f7e13c05aaa0a76fa/mix.exs) |
 | fredguth/kino_promptbuddy | [ReqLLM](https://github.com/fredguth/kino_promptbuddy/blob/20989312177c68842ed351dc68c9f8705ad6b269/mix.exs) |
@@ -206,15 +223,19 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | georgeguimaraes/tribunal-juror | [ReqLLM](https://github.com/georgeguimaraes/tribunal-juror/blob/7823ff44c35e4c1d314efaf90790e2d6afde3f12/mix.exs) |
 | GES233/PurpleChonkyWhale | [ReqLLM](https://github.com/GES233/PurpleChonkyWhale/blob/1b82d632974b3d2968a2163453ddcbddcd45cb70/apps/cirrus/mix.exs) |
 | getminga/minga | [ReqLLM](https://github.com/getminga/minga/blob/1458f31e3ef4a6c5a0b713ea822b66772fbcf7ea/mix.exs) |
+| gilbertwong96/tool_call | [req_llm](https://github.com/gilbertwong96/tool_call/blob/5bf55f0dc93a8af4765583b530505a49e8f24a39/bench/mix.exs) |
 | glific/glific | [ReqLLM](https://github.com/glific/glific/blob/59745ae0be8f8a1aa6cdaa5d9a70e92e6975f0ec/mix.exs) |
 | glossia/glossia | [ReqLLM](https://github.com/glossia/glossia/blob/ce9af6d21c395a385a6d3c082e72aca99ce95ebc/app/mix.exs) |
 | gofenix/nex-agent | [ReqLLM](https://github.com/gofenix/nex-agent/blob/d5d44d503fd15e044daa0bf043fec603f5863e8a/mix.exs) |
+| guttenbergovitz/ravner | [req_llm](https://github.com/guttenbergovitz/ravner/blob/f5445aecd7669d051655c463c6e10271b2930338/mix.exs) |
 | hattoriai/tayori | [ReqLLM](https://github.com/hattoriai/tayori/blob/4b16908a665743eb2bbd9078d8e1ebcf0ba81fcc/mix.exs) |
 | hawkyre/agentix | [ReqLLM](https://github.com/hawkyre/agentix/blob/3e19334bd3fa496d8b94350fa546272315e2ed0d/mix.exs) |
 | heddlehq/Heddle | [ReqLLM](https://github.com/heddlehq/Heddle/blob/f47641f9b9fad251d54d325047f7b4d92871451b/apps/heddle_ai/mix.exs) |
 | hellcoderz/coding_agent_ex | [ReqLLM](https://github.com/hellcoderz/coding_agent_ex/blob/646292cfaa08b992d7ea4b9e66df2d4192245c5c/mix.exs) |
 | herissondev/herisson.dev | [ReqLLM](https://github.com/herissondev/herisson.dev/blob/70b5657f885ca13eeb13e25770fa5ce695634c37/mix.exs) |
 | houllette/lemieux | [ReqLLM](https://github.com/houllette/lemieux/blob/2c27c11fcd3a4d7cd0f664e4dd573702b454d8cf/mix.exs) |
+| houllette/lemieux_systemone_compaction | [req_llm](https://github.com/houllette/lemieux_systemone_compaction/blob/fc74edadb4d11d98cc8a9bc0aa234cec7a52f620/mix.exs) |
+| Ixway-Labs/ixway | [req_llm + llm_db](https://github.com/Ixway-Labs/ixway/blob/7f983620b777bb5e459cbab3b3073bb0f9abc9da/mix.exs) |
 | jasondoggart/jasondoggart | [ReqLLM](https://github.com/jasondoggart/jasondoggart/blob/2d5db38eb20eed1ee8e42435ad6050857e19b8e8/apps/commonplace/mix.exs) |
 | jfranciscosousa/atlas | [ReqLLM](https://github.com/jfranciscosousa/atlas/blob/b22b4d3cf68e3d14fbc11390e3132041698e650e/apps/api/mix.exs) |
 | Jindequan/AIBrain | [ReqLLM](https://github.com/Jindequan/AIBrain/blob/8529b80eb9aa5bdacaa5de9654eda81fabf83cdc/server/mix.exs) |
@@ -223,9 +244,11 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | jmanhype/req_llm_gateway | [ReqLLM](https://github.com/jmanhype/req_llm_gateway/blob/cd476e276baf6df33fbaf07daea1ab8e69ee9137/mix.exs) |
 | joelhooks/koko | [ReqLLM](https://github.com/joelhooks/koko/blob/d56656961905afd43e1b0e940bf5c88c39042f77/mix.exs) |
 | josefrichter/townsquare-crowd | [ReqLLM](https://github.com/josefrichter/townsquare-crowd/blob/b3306bbc841bde8b6381b1a1531d3057b2ca2429/mix.exs) |
+| kuwa72/smap | [req_llm](https://github.com/kuwa72/smap/blob/b61a3968525817b9724c2b791f1be6811dd6ee14/mix.exs) |
 | lawik/epix | [ReqLLM](https://github.com/lawik/epix/blob/14db6aaab15ed8b0740050d82170adb979f18c19/mix.exs) |
 | lexlapax/loopex | [ReqLLM](https://github.com/lexlapax/loopex/blob/1cbef2ffcef1e866c7716237d10a69590cbc82dc/apps/loopex_llm_reqllm/mix.exs) |
 | lostbean/req_cassette | [ReqLLM](https://github.com/lostbean/req_cassette/blob/cb0251ca394952de46007bb32f5051feb66e896e/mix.exs) |
+| lukegalea/ash-coding-harness | [req_llm + llm_db](https://github.com/lukegalea/ash-coding-harness/blob/4bfdcb2e2d6efed67aad8bf2b5c4679b0a6bf473/harness/mix.exs) |
 | lukegalea/ash_agent | [ReqLLM](https://github.com/lukegalea/ash_agent/blob/c8f363b898dd9fc69cc4a208d40983a5073aa3ed/mix.exs) |
 | lukegalea/ash_enterprise | [ReqLLM](https://github.com/lukegalea/ash_enterprise/blob/dcb096fa88c180a0312abb38f484db05509d40d3/mix.exs) |
 | lukegalea/ash_judgments | [ReqLLM](https://github.com/lukegalea/ash_judgments/blob/9b903be2152a53b7799008bf85db0101666dea35/mix.exs) |
@@ -240,21 +263,31 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | mxgrn/lazyparrot | [ReqLLM](https://github.com/mxgrn/lazyparrot/blob/3aa6756b985e72ea34e6f37f8bf63cbe345c0ac1/mix.exs) |
 | mxgrn/octomocto | [ReqLLM](https://github.com/mxgrn/octomocto/blob/82550011ed5a13ffb544a816cc8e4bfebca97293/mix.exs) |
 | mxgrn/understudy | [ReqLLM](https://github.com/mxgrn/understudy/blob/bae44d184884e3ecbd00f7a6681e3ba7950431f0/mix.exs) |
+| nessamurmur/grow_assist | [req_llm](https://github.com/nessamurmur/grow_assist/blob/1ea6161a544df913db950f4c85f6e41ac9df4011/elixir/mix.exs) |
 | nornscode/norns-sdk-elixir | [ReqLLM](https://github.com/nornscode/norns-sdk-elixir/blob/ec787947e2b3712eb507cfb358d9eeda8358cb0e/mix.exs) |
 | nshkrdotcom/gepa_ex | [ReqLLM](https://github.com/nshkrdotcom/gepa_ex/blob/d6cf242b7b1d10fe972e20fd3cd06af618f599e2/mix.exs) |
 | nshkrdotcom/req_llm_zai | [ReqLLM](https://github.com/nshkrdotcom/req_llm_zai/blob/d5cbed21841100d61c517ae0b2205d87e5357d21/mix.exs) |
+| nyo16/caliper | [req_llm](https://github.com/nyo16/caliper/blob/d5a5368db1dee61cf6e5495f4a49e805d6679e14/mix.exs) |
 | obutuz/swarmshield | [ReqLLM](https://github.com/obutuz/swarmshield/blob/3561e37a4ad6b7693527a1c80d5d62d20bd7a599/mix.exs) |
 | OtaviOuu/busca_estagio_ash | [ReqLLM](https://github.com/OtaviOuu/busca_estagio_ash/blob/dd1e7cb44a8c6e1f9db5c6d38c58c6fce73a06ea/mix.exs) |
 | OtaviOuu/so2_float | [ReqLLM](https://github.com/OtaviOuu/so2_float/blob/bff64deabc2daa3dd877a0cd10047b6ce43390fe/mix.exs) |
+| parlant/harness | [req_llm](https://github.com/parlant/harness/blob/cea1ff59d7fd9ae65221446aea24beac8c467b21/mix.exs) |
 | pawel-dubiel/AgentMachine | [ReqLLM](https://github.com/pawel-dubiel/AgentMachine/blob/19f242b0539c9b4e6bb15edad811c7e88c3d6e8b/mix.exs) |
 | pluralsh/console | [ReqLLM](https://github.com/pluralsh/console/blob/593f09c69771e23b5a10e12eeeee9d9f23267cab/mix.exs) |
+| pluralsh/plural | [req_llm](https://github.com/pluralsh/plural/blob/e4e84c448824595dbae562fbdf2108b7b03cf69c/mix.exs) |
 | pxp9/try_nerves | [ReqLLM](https://github.com/pxp9/try_nerves/blob/0b9418b35242c8fe91143d1e1804c8301307adf1/nerves_firmware/mix.exs) |
+| ragentic-io/manifests | [req_llm](https://github.com/ragentic-io/manifests/blob/b67abb665a6a376dd9149a7fb4976e260ece7780/mix.exs) |
 | regents-ai/ash-template | [ReqLLM](https://github.com/regents-ai/ash-template/blob/1a407f6d34f5f1bca56131cfa186eda5876313c5/platform/mix.exs) |
+| rellen/rescord | [req_llm](https://github.com/rellen/rescord/blob/6dd5872bc4246a6ad7a51f05cf168706b1095606/platform/mix.exs) |
 | reposit-bot/reposit | [ReqLLM](https://github.com/reposit-bot/reposit/blob/500072f91a5c3ec187c4cf93c418fa4d62814727/mix.exs) |
 | RESTAR-inc/brainless | [ReqLLM](https://github.com/RESTAR-inc/brainless/blob/722513cff8aa469a1641e815f85331c7f9b779f1/mix.exs) |
 | robertluiz/ElixirClaw | [ReqLLM](https://github.com/robertluiz/ElixirClaw/blob/36886eecd685b21d7dcda657e7a517837b642432/mix.exs) |
+| rodesousa/roda | [req_llm](https://github.com/rodesousa/roda/blob/9cd81af34864ed74c88e48670e959ffe34be845f/mix.exs) |
+| rodesousa/scrollcards | [req_llm](https://github.com/rodesousa/scrollcards/blob/bae98a0a5ed1f9ee7d9afef9edd3d4d70d1f875f/mix.exs) |
+| RoyalMist/mam-code | [req_llm](https://github.com/RoyalMist/mam-code/blob/0ca0cf4cbdc7e7eea81229ce3a6886e9c95fab77/mix.exs) |
 | ruaylabs/melocoton | [ReqLLM](https://github.com/ruaylabs/melocoton/blob/b35f8079ad5fe4debbe7d12674edab47e4f20064/mix.exs) |
 | sagents-ai/sagents | [ReqLLM](https://github.com/sagents-ai/sagents/blob/c1a26a3e653db76e3330fb432126568b1e250990/mix.exs) |
+| samrat/octoroom | [req_llm](https://github.com/samrat/octoroom/blob/240d364d4f4b9b6f5696108766f77144c211e705/agents/mix.exs) |
 | schemeway/llm-app | [ReqLLM](https://github.com/schemeway/llm-app/blob/974551816a7b938c6b0ff6296068f4154808f5fe/mix.exs) |
 | ScriptKittyOS/Trinity | [ReqLLM](https://github.com/ScriptKittyOS/Trinity/blob/9b1a885db8171d5d58c196a960f6d91652061902/mix.exs) |
 | seanchatmangpt/ash_a2a | [ReqLLM](https://github.com/seanchatmangpt/ash_a2a/blob/daf80e8859e5a3ac3d781d1f95ab4401e55a1072/mix.exs) |
@@ -275,6 +308,7 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | teacherspace/langfuse_evals | [ReqLLM](https://github.com/teacherspace/langfuse_evals/blob/7ee493b1faacff2e30da9d70e6c78e0aea42b531/apps/req_llm/mix.exs) |
 | team-alembic/ash_training | [ReqLLM](https://github.com/team-alembic/ash_training/blob/b56a4705c9546c80a76a5cc1de8a52984853e436/mix.exs) |
 | The-Verscienta/kiln_cms | [ReqLLM](https://github.com/The-Verscienta/kiln_cms/blob/058b21adb2aee6642e1d12c1ffed491005811806/mix.exs) |
+| ThePJMP/reportes-cm | [req_llm](https://github.com/ThePJMP/reportes-cm/blob/bf742effb7729740a09a79c23f5434c63e95f3c5/mix.exs) |
 | TomBers/dialectic | [ReqLLM](https://github.com/TomBers/dialectic/blob/a8512286f313e4493598b3c73fd2ac65092f36d4/mix.exs) |
 | TomBers/grid_media_manager | [ReqLLM](https://github.com/TomBers/grid_media_manager/blob/633385425d7dcd53584182a388d3a8613ca2ce82/mix.exs) |
 | TomBers/scidoc | [ReqLLM](https://github.com/TomBers/scidoc/blob/14e7a9b1442e9827356d3c84bd9e810ce806ec38/mix.exs) |
@@ -289,9 +323,13 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | vinibrsl/gut | [ReqLLM](https://github.com/vinibrsl/gut/blob/3885c8daa28e93fda7f24502142ad0a2c50dabb5/mix.exs) |
 | vladmaraev/scaped | [ReqLLM](https://github.com/vladmaraev/scaped/blob/cf30fbbb4aed41c80cd5e534d0113ba98d535cf5/mix.exs) |
 | vxpipe/vxpipe | [ReqLLM](https://github.com/vxpipe/vxpipe/blob/26350a8c2be3134a8d37725718b81b1a5dc3ee15/apps/vxpipe_call_engine/mix.exs) |
+| wardrik-dev/wardrik | [req_llm](https://github.com/wardrik-dev/wardrik/blob/af9687ecc870460774e671aa12b8edc6706463ce/packages/wardrik_core/mix.exs) |
+| waynehamadi/req-llm-datacircle | [req_llm](https://github.com/waynehamadi/req-llm-datacircle/blob/4ad6485baae497a26b4486760d87547dc50275b3/mix.exs) |
 | wcp1231/prehen | [ReqLLM](https://github.com/wcp1231/prehen/blob/05b13e4fe05c24156784419ae431ac9bcedc8f82/mix.exs) |
 | wir-drei-digital/nexus | [ReqLLM](https://github.com/wir-drei-digital/nexus/blob/57611c82d82ae975d340bb5f176e795de714c822/mix.exs) |
 | yauritux/reqllm_demo | [ReqLLM](https://github.com/yauritux/reqllm_demo/blob/1fd692999c34f595e97327d71f95f264099e000a/mix.exs) |
+| Young-Scandinavians-Club/ysc.org | [req_llm](https://github.com/Young-Scandinavians-Club/ysc.org/blob/f5d4d0d46420c63a0ddeb674b04ff0ea181e3171/query_console/mix.exs) |
+| zblanco/runic_ai | [req_llm](https://github.com/zblanco/runic_ai/blob/98d32c85fab8251c6da7b8ea2cde50b58505fef3/mix.exs) |
 
 ## Built with LLMDB
 
@@ -304,6 +342,23 @@ Each link opens the source file at the commit checked on January 1, 2027. Some d
 | matteing/opal | [LLMDB](https://github.com/matteing/opal/blob/36f655c5cfe0d903bbe7419feaad990b0b7989a9/opal/mix.exs) |
 | trento-project/web | [LLMDB](https://github.com/trento-project/web/blob/b146b5e514c774da07c0a67e275ec2420fcc6d10/mix.exs) |
 | youfun/Handbean | [LLMDB](https://github.com/youfun/Handbean/blob/75799bbcf809f6801116e726eb49edb6be16f103/mix.exs) |
+
+## Integrations and examples
+
+| Project | Source |
+| --- | --- |
+| alvera-ai/atomic-fi | [document_parser.ex](https://github.com/alvera-ai/atomic-fi/blob/b96417d6cf84bdbc79a8bb0824b87001095b0ce4/lib/atomic_fi/document_parser.ex) |
+| barnabasJ/jido_document | [README.md](https://github.com/barnabasJ/jido_document/blob/8c203dc293736a7a3c47479a764a83234ca9c564/README.md) |
+| bradleygolden/ash_agent_mcp | [openai_test.exs](https://github.com/bradleygolden/ash_agent_mcp/blob/d7d5fbc6288f59ef9978dad557dd90dd408e9455/test/integration/mcp_tools/req_llm/openai_test.exs) |
+| chgeuer/jido_sessions | [README.md](https://github.com/chgeuer/jido_sessions/blob/1ab0aa587bb9e99ec1409b076573ada2d7dbb36c/README.md) · [Copilot LiveView](https://github.com/chgeuer/copilot_lv/blob/76710c4c5c0f193e8b4c369a72ac318def22fbdd/mix.exs) |
+| chgeuer/jido_tool_renderers | [README.md](https://github.com/chgeuer/jido_tool_renderers/blob/7118928d4f3d7e5d02b8efcac378825337a335d4/README.md) · [Copilot LiveView](https://github.com/chgeuer/copilot_lv/blob/76710c4c5c0f193e8b4c369a72ac318def22fbdd/mix.exs) |
+| dl-alexandre/apple_intents_jido | [jido.ex](https://github.com/dl-alexandre/apple_intents_jido/blob/bf3c7496a7ce11d1148cb6524f1eec2d4ed61c89/lib/apple_intents/jido.ex) |
+| elixir-composer/composer_jido | [jido.ex](https://github.com/elixir-composer/composer_jido/blob/56d514478f522cf5dc5879ea4ec6fdb23dd89a56/lib/composer/composer_jido/steps/setup/jido.ex) · [ollama_smoke_test.exs](https://github.com/elixir-composer/composer_jido/blob/56d514478f522cf5dc5879ea4ec6fdb23dd89a56/test/integration/ollama_smoke_test.exs) |
+| ideia4it/openui | [jido_ai.exs](https://github.com/ideia4it/openui/blob/eef1ed5418c21f9f132a6f8305e7fe1bd7be90b9/examples/liveview_chat/jido_ai.exs) · [req_llm.exs](https://github.com/ideia4it/openui/blob/eef1ed5418c21f9f132a6f8305e7fe1bd7be90b9/examples/liveview_chat/req_llm.exs) |
+| lawik/try_hailo | [backend.ex](https://github.com/lawik/try_hailo/blob/1b877c4d960e75070c44a9d3d6cbbaa34d80ad77/lib/try_hailo/epix/backend.ex) |
+| nshkrdotcom/inference | [live_req_llm.exs](https://github.com/nshkrdotcom/inference/blob/4670484ce2b8c0f3ebf32c036d1c084c4f65d6fd/examples/live_req_llm.exs) |
+| nshkrdotcom/switchyard | [README.md](https://github.com/nshkrdotcom/switchyard/blob/6f4806f0fd275efd61d518d6a471fbcc7f510831/sites/site_jido/README.md) |
+| refpath/sigil_guard | [jido.md](https://github.com/refpath/sigil_guard/blob/6b75113018019b41b8f3f403705dbb58c6678f56/guides/integrations/jido.md) · [langchain-reqllm.md](https://github.com/refpath/sigil_guard/blob/6b75113018019b41b8f3f403705dbb58c6678f56/guides/integrations/langchain-reqllm.md) |
 
 ## Earlier examples and integrations
 
